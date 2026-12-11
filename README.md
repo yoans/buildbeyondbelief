@@ -10,6 +10,7 @@ No server. No database. Booking is a Cal.com embed. The project questionnaire op
 - `/book/` Project Assessment
 - `/fit-call/` free fit call
 - `/work/` case studies
+- `/log/` site log
 - `/blueprint/` and `/ai-native-engineer-checklist/`
 - `/project-questionnaire/`
 
